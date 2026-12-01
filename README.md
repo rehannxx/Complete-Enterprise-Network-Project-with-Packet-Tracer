@@ -1,3 +1,4 @@
+<img width="2602" height="1466" alt="ccna10" src="https://github.com/user-attachments/assets/57310efa-777e-4372-9053-fd6266af7c31" />
 # Complete-Enterprise-Network-Project-with-Packet-Tracer
 # Complete Enterprise Network Design Using Cisco Packet Tracer
 
